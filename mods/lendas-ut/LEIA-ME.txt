@@ -1,0 +1,5 @@
+Lendas no Ultimate Team: os 436 jogadores lendarios que o jogo tem (Pele, Maradona...) ganham
+carta no UT, com nome e atributos. O banco de cartas e montado a partir do SEU jogo na primeira
+vez que o mod liga (nenhum arquivo da EA vem no pacote). Desligue o mod para voltar ao original.
+Quem hospeda o servidor online tambem precisa do mod ligado para os lendarios aparecerem no
+mercado e nos pacotes.

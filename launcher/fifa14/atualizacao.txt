@@ -1,0 +1,3 @@
+// Atualizações do port: o launcher consulta as versões publicadas neste repositório do GitHub.
+// Apague a linha abaixo para nunca procurar atualizações.
+repo=madkils/FIFA-14-PS4-PC-Beta-1

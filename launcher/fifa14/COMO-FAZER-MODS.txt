@@ -1,0 +1,46 @@
+FIFA 14 PC (PORT DO PS4) - COMO USAR E COMO FAZER MODS
+=====================================================
+
+USAR UM MOD
+1. Launcher > aba MODS > "Adicionar mod (.zip)" e escolha o .zip do mod.
+2. Ele já fica ligado. Liga/desliga cada mod na mesma aba. "Mods" desligado = jogo original.
+3. Se dois mods trocam o mesmo arquivo, vale o que está mais abaixo na lista (ordem alfabética
+   do nome da pasta; para mudar a ordem, renomeie a pasta em mods, ex.: "z-meu-mod").
+Os mods nunca mexem nos arquivos do seu jogo: o port monta um arquivo à parte (data_patch.big)
+que o jogo lê antes dos outros. Desligou, o jogo volta a ser o original na hora.
+
+COMO É UM MOD
+Um .zip (ou uma pasta dentro de mods) com os arquivos do jogo que ele troca, no MESMO caminho
+que eles têm dentro dos .big do jogo:
+
+    meu-mod.zip
+      nome.txt            (opcional) nome que aparece no launcher
+      LEIA-ME.txt         (opcional) descrição que aparece no launcher
+      data\sceneassets\kit\kit_10_0_0.rx3        uniforme titular do Manchester City
+      data\sceneassets\ball\ball_32_textures.rx3 textura da bola 32
+      data\db\fifa_ng_db.db                      banco de dados (times, elencos, jogadores)
+
+Arquivos com nome novo (ex.: o uniforme de um time que não tinha) também entram.
+
+ONDE FICA CADA COISA (id = número do time/bola no banco de dados)
+- Uniformes:  data\sceneassets\kit\kit_<id do time>_<tipo>_0.rx3
+              tipo 0 = titular, 1 = reserva, 2 = goleiro, 3 = terceiro
+- Bolas:      data\sceneassets\ball\ball_<id>.rx3 e ball_<id>_textures.rx3
+- Escudos:    data\sceneassets\crest\crest_<id>.rx3 (no campo)
+              data\ui\imgassets\crest\light\l<id>.dds e dark\l<id>.dds (menus)
+- Rostos:     data\sceneassets\heads\, faces\, hair\
+- Banco:      data\db\fifa_ng_db.db (+ fifa_ng_db-meta.xml)
+- Placar:     data\ui\game\overlays\overlay_9002.big (padrão) e overlay_8002.big
+
+TIRAR UM ARQUIVO DO JOGO PARA EDITAR
+Na pasta do port, abra o Prompt de Comando e rode:
+    python\python.exe scripts\fifa14_extrair.py "<pasta do seu jogo>" kit_10_
+Os arquivos saem descompactados na pasta "extraido". Use --lista para só ver os nomes.
+
+FORMATOS
+- .rx3 do uniforme é o mesmo molde do FIFA de PC da mesma geração (RX3 versão 4, texturas
+  DXT sem embaralhamento): ferramentas de RX3 de FIFA de PC servem como ponto de partida.
+- O banco de dados é o formato "DB" dos FIFAs de PC (com o -meta.xml).
+- Teste sempre no jogo: o port é novo e nem toda ferramenta de PC foi testada.
+
+NÃO DISTRIBUA ARQUIVOS ORIGINAIS DO JOGO sem mudança: mande só o que você mudou.

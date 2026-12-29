@@ -1,0 +1,54 @@
+========================================================================
+  FIFA 14 PC — AVISO SOBRE ANTIVÍRUS (FALSO POSITIVO)
+========================================================================
+
+Alguns antivírus acusam o FIFA14.exe ou o sacredfire-game.exe como vírus.
+ISSO É UM FALSO POSITIVO. O programa NÃO tem vírus.
+
+O QUE ESTE PROGRAMA É
+---------------------
+É um PORT NATIVO do FIFA 14 de PS4 para PC. O código do jogo roda
+DIRETO no processador do seu PC — não é um emulador, não fica "imitando"
+o console. A gente só reimplementou as partes de sistema do PS4 (as
+chamadas internas e a parte de vídeo) pra tudo funcionar no Windows.
+
+POR QUE O ANTIVÍRUS RECLAMA MESMO ASSIM
+---------------------------------------
+Pra rodar o jogo, o programa precisa CARREGAR e EXECUTAR o código do FIFA
+e reservar memória pra isso (comportamento de "carregador"). Além disso,
+o .exe não tem assinatura digital paga.
+
+Pro antivírus que decide "no chute" (por semelhança, não por análise real),
+um programa sem assinatura que carrega e roda outro código PARECE suspeito
+— mesmo sendo 100% legítimo. É o mesmo tipo de falso positivo que atinge
+ferramentas de baixo nível em geral (inclusive emuladores como shadPS4,
+RPCS3 e PCSX2). Não é que exista vírus; é a heurística exagerando.
+
+COMO CONFERIR VOCÊ MESMO
+------------------------
+  - Normalmente é algo como 8 a 12 de ~70 antivírus, com nomes genéricos
+    (Trojan.Generic, Wacatac, Heuristic, ML.Attribute, Zusy...). Isso é a
+    "cara" de um falso positivo.
+  - Os antivírus grandes e sérios (Microsoft Defender, Kaspersky, ESET,
+    BitDefender) costumam NÃO acusar, ou liberam depois da análise.
+
+É DE CÓDIGO ABERTO
+------------------
+Quem não quiser confiar no .exe pronto pode compilar o programa do
+código-fonte e gerar o próprio executável. O código está disponível e o
+jogo em si NÃO acompanha o pacote — você usa a sua própria cópia do FIFA 14.
+
+Nenhum arquivo do pacote "liga pra casa" escondido. O Python que vem junto
+é o oficial do python.org (com o hash verificado), e as bibliotecas são de
+código aberto conhecidas.
+
+SE VOCÊ CONFIA E QUER PARAR OS ALERTAS
+-------------------------------------
+Você pode adicionar a PASTA do jogo como exceção no seu antivírus. Faça
+isso só se baixou de uma fonte em que confia (o canal/link oficial) e por
+sua conta. Nunca desative o antivírus inteiro.
+
+  Windows Defender: Segurança do Windows > Proteção contra vírus e ameaças
+  > Gerenciar configurações > Exclusões > Adicionar uma exclusão > Pasta.
+
+========================================================================

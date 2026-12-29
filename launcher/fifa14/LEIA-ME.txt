@@ -1,0 +1,173 @@
+FIFA 14 (PS4) PARA PC - BETA 3
+==============================
+
+Port nativo do FIFA 14 de PS4 (CUSA00111) para Windows. NENHUM ARQUIVO DO JOGO VEM NESTE
+PACOTE: você precisa da sua própria cópia do jogo (e, se quiser a Copa do Mundo, do update).
+
+NOVIDADES DA BETA 3
+- ONLINE PELA INTERNET CORRIGIDO: entre PCs diferentes (Radmin VPN etc.) o jogo de quem
+  entrava ficava parado na tela inicial depois do login. Agora a partida online inteira roda
+  liso entre PCs.
+- Cada jogador SEMPRE com o SEU clube do Ultimate Team: o servidor guarda as contas
+  (dados\accounts.json) e ninguém abre o clube de outra pessoa, mesmo depois de reiniciar o
+  servidor ou de outro jogador entrar primeiro.
+- Mercado de transferências do UT: estádios, bolas, uniformes e escudos à venda (antes a
+  busca mostrava só jogadores).
+- LENDAS NO ULTIMATE TEAM: os 436 jogadores lendários que o jogo tem (Pelé, Maradona,
+  Völler...) ganham carta BRANCA de lenda, com nome, rosto e bandeira. Aparecem nos pacotes
+  de ouro (raro) e no mercado. Vem como o mod "Lendas no Ultimate Team" (aba MODS, já
+  ligado): o banco de cartas é montado a partir do SEU jogo na primeira vez. Quem hospeda o
+  servidor também precisa do mod ligado para as lendas aparecerem.
+- Cartas IF (em forma, carta PRETA, +3 no geral e nos atributos) nos pacotes e no mercado.
+- Mais cartas RARAS: agora também pratas e bronzes raros, e os pacotes premium trazem mais
+  raros. No mercado, o filtro de raridade mostra só raros, IF e lendas.
+- Para quem ajuda a achar erros: uma linha  net_log=2  no bbport.ini grava um registro
+  detalhado do online em dados\logs.
+Quem tem a Beta 2: o launcher avisa e atualiza sozinho (os saves e os clubes do UT, na pasta
+dados, ficam). Quem preferir baixar o zip: extraia numa pasta nova e copie a pasta "dados"
+inteira da Beta 2 para dentro dela.
+IMPORTANTE (UT online): o clube fica ligado ao NOME de jogador da aba ONLINE. Use sempre o
+mesmo nome de antes; com outro nome o servidor cria um clube novo, vazio (o antigo continua
+lá e volta quando você usar o nome antigo de novo).
+
+NOVIDADES DA BETA 2
+- ONLINE com os amigos: Amistosos Online (convite, lobby, partida, revanche) e Ultimate Team
+  ONLINE (cada jogador com o seu clube; "Jogo Individual Online" com busca de adversário),
+  num servidor próprio que qualquer jogador pode hospedar. Passo a passo para jogar com os
+  amigos/inscritos: COMO-JOGAR-ONLINE.txt.
+  Estou trabalhando num SERVIDOR OFICIAL 24h (sem Radmin e sem ninguém precisar hospedar),
+  que vem na próxima atualização.
+- Modo de FPS "Padrão PS4" (igual ao console) e 60/120/livre; menus, cenas e replays também
+  seguem o FPS escolhido.
+- Aba MODS no launcher: "Adicionar mod (.zip)" para uniformes, bolas, escudos, placares e
+  elencos; liga/desliga na hora, sem mexer no seu jogo. Veja COMO-FAZER-MODS.txt.
+- Atualização automática: o launcher avisa quando sai uma versão nova do port.
+- Instalação numa pasta "FIFA 14 PS4" com atalhos "FIFA 14" e "FIFA 14 Launcher".
+- Resolução 1280x720 e 1600x900 para PCs mais fracos (aba GRÁFICOS).
+- VSync (aba GRÁFICOS): acaba com a imagem "rasgando" em placas AMD.
+- Aba CONTROLES: troque as teclas do teclado.
+- Cópia automática dos saves a cada vez que o jogo abre (veja "SE O SAVE ESTRAGAR").
+- O launcher avisa quando o update está incompleto (antes o jogo simplesmente não abria) e
+  então roda o jogo sem ele.
+- Corrigido: com dumps/PKG "fake SELF", a aba GRÁFICOS dentro do jogo e a escolha de
+  estádio/bola não funcionavam.
+Quem tem a Beta 1: extraia a Beta 2 numa pasta nova (a atualização automática vale daqui
+para frente). Para manter os saves, copie dados\saves-base e dados\saves-update da Beta 1.
+
+COMO JOGAR
+1. Extraia este zip numa pasta nova e vazia (não por cima de uma versão antiga).
+2. Abra FIFA14.exe.
+3. Aba JOGO > SELECIONAR... e escolha o seu jogo:
+   - pasta de um dump: escolha o arquivo eboot.bin dentro dela;
+   - arquivo .pkg (PKG de backup/"fake");
+   - imagem .iso (o Windows monta a imagem sozinho).
+4. (Opcional) UPDATE > SELECIONAR...: o update 1.05 traz a Copa do Mundo FIFA Brasil 2014.
+   Sem ele o jogo roda na versão 1.00. Dá para ligar/desligar o update a qualquer momento.
+5. Volte ao INÍCIO e clique em JOGAR (ou Enter).
+
+A primeira vez demora um pouco: o launcher prepara uma pasta de execução (links para os
+arquivos do jogo, sem ocupar espaço extra) e as imagens do executável. Um PKG é extraído
+uma vez para dados\pkg; uma ISO é copiada uma vez (não dá para criar links dentro dela).
+
+O QUE O SEU JOGO PRECISA
+- Versão 1.00 do jogo (CUSA00111, EUA). O update suportado é o 1.05.
+- Executáveis decriptados ou "fake SELF" (o que os dumpers e os PKGs de backup trazem).
+  PKGs da PSN criptografados pelo console não funcionam: só o console tem as chaves deles.
+
+DENTRO DO JOGO
+- Insert ou L3+R3 abre o menu do port (gráficos, nitidez, estádio/bola, controles, sair).
+- Opções de jogo > aba GRÁFICOS (aperte L1): resolução, antisserrilhamento, tela cheia,
+  limite de FPS e sair do jogo, nos menus do próprio jogo.
+- Teclado: Espaço = X, C = R3 (troque na aba CONTROLES do launcher). Controle de PS4/PS5/Xbox
+  funcionam sem configurar.
+
+SE O SAVE ESTRAGAR
+Cada vez que o jogo abre, o launcher guarda uma cópia dos saves (as 10 últimas, só quando
+algo mudou) em dados\backup-saves\base (ou \update), numa pasta com a data. Para voltar:
+feche o jogo, apague a pasta dados\saves-base\user\savedata (ou saves-update) e copie no
+lugar dela a pasta "savedata" da cópia que você quer. E por favor mande para nós o log
+daquele dia (dados\logs), para acharmos a causa.
+
+SE O UPDATE (COPA DO MUNDO) NÃO ABRIR
+O update 1.05 tem 11 arquivos (eboot.bin, memoryfw_patch.ini, data_startup.big/.bh,
+data_worldcup.big/.bh, CardsDLLzf.prx, EAWebKit.prx, a pasta dlc com powdllzf.prx e
+FootballCompEngzf.prx, sce_sys). Se faltar algum, o launcher avisa quais e roda o jogo sem o
+update. Copie o PKG do update inteiro, ou no PS4 a pasta
+/mnt/sandbox/pfsmnt/CUSA00111-app0-patch0-union.
+
+JOGAR ONLINE
+O online NÃO usa os servidores da EA (desligados desde 2017-2019): um de vocês hospeda o
+servidor do port e todos entram nele. Ninguém precisa de conta da EA nem da PSN.
+
+ Quem HOSPEDA (pode ser você mesmo, que também joga):
+ 1. Launcher > aba ONLINE > "Hospedar servidor neste PC". Abre a janela "Servidor online";
+    deixe ela aberta enquanto o pessoal joga. Se o Windows perguntar sobre o Firewall,
+    clique em PERMITIR (redes privadas; marque públicas também se for jogar pela internet).
+ 2. Passe o seu endereço para os amigos (veja "QUE ENDEREÇO USAR" abaixo).
+
+ TODOS (inclusive quem hospeda):
+ 1. Aba ONLINE: "Jogar online" = Ligado; escolha o seu nome de jogador (3 a 16 letras,
+    números, _ ou -; cada um com um nome diferente); em "Servidor" coloque o endereço de quem
+    hospeda (quem hospeda no próprio PC usa 127.0.0.1, o launcher já preenche).
+ 2. JOGAR. No menu principal do jogo aperte R3 (C no teclado) = "Entrar nos servidores da EA".
+ 3. Amistosos Online: um entra em "Amistosos Online" e espera; o outro entra também, escolhe
+    o amigo na lista e convida; quem recebe aceita o convite. Os dois escolhem o time no
+    lobby, ficam prontos e a partida começa. No fim dá para pedir revanche.
+ Se o Windows perguntar sobre o Firewall quando o JOGO abrir, clique em PERMITIR também:
+ a partida é ligada direto de um PC ao outro (porta UDP 3659).
+
+ QUE ENDEREÇO USAR
+ - Quem hospeda E joga no mesmo PC e vai jogar com gente de fora: em "Servidor" use o
+   próprio IP da rede (ex.: o 26.x do Radmin), não 127.0.0.1.
+ - Mesma casa/rede: o IP do PC que hospeda, que a janela do servidor mostra
+   ("Endereço IPv4", ex.: 192.168.0.10).
+ - Pela internet, jeito MAIS FÁCIL: todos instalam o mesmo programa de rede virtual
+   (Radmin VPN, ZeroTier ou Hamachi), entram na mesma rede, e usam o IP que esse programa
+   mostra para o PC de quem hospeda. Não precisa mexer no roteador.
+ - Pela internet sem rede virtual: quem hospeda libera no roteador (encaminhamento de
+   portas) para o PC dele as portas TCP 3658, 10041, 10744, 17502, 40080, 40443, 42127, 42230
+   e UDP 10000, 17502, e passa o IP público (ou um nome DDNS). Para a partida, CADA jogador
+   precisa receber UDP 3659 no próprio PC (encaminhar no roteador dele). Internet com CGNAT
+   (comum em operadora de celular/fibra) não aceita encaminhamento: use a rede virtual.
+
+ ULTIMATE TEAM
+ - Funciona pelo mesmo servidor. Para jogar UT sozinho: hospede no seu PC e use 127.0.0.1.
+ - Cada jogador tem o SEU clube no servidor (guardado no PC de quem hospeda). Clube novo
+   começa com 10 milhões de moedas; estádios, uniformes, bolas e escudos todos liberados.
+ - Contra outra pessoa: UT > JOGAR > Jogo Individual Online (os dois ao mesmo tempo).
+
+ SE NÃO CONECTAR
+ - "Não foi possível conectar" / fica carregando: confira o endereço, se a janela do servidor
+   está aberta e o Firewall do PC que hospeda (as duas permissões).
+ - Convite não chega: os dois precisam ter apertado R3 e estar com nomes DIFERENTES.
+ - O convite chega mas a partida não começa (fica "Esperando adversário"): é a porta UDP 3659;
+   use a rede virtual ou libere o Firewall/roteador.
+ - Mande os registros de dados\logs (dos dois lados) e o texto da janela do servidor.
+
+WINDOWS 11: "CONTROLE INTELIGENTE DE APLICATIVOS"
+Com essa proteção ligada o Windows bloqueia o FIFA14.exe sem perguntar, porque ele não tem
+assinatura digital paga (não é vírus, veja AVISO-ANTIVIRUS.txt). Para jogar é preciso
+desligar: Segurança do Windows > Controle de aplicativos e do navegador > Configurações do
+Controle Inteligente de Aplicativos > Desligado. Atenção: em muitas versões do Windows 11,
+depois de desligada a proteção só volta reinstalando o sistema. Quem não quiser desligar pode
+esperar uma versão assinada.
+
+ONDE FICAM AS COISAS
+- dados\logs: registros de cada partida (mande junto ao relatar um problema).
+- dados\saves-base / dados\saves-update: seus saves.
+- fifa14-launcher.ini: as opções do launcher; bbport.ini: as do menu do port.
+- Se o jogo estiver em outro disco, a pasta de execução fica nesse disco, em X:\FIFA14-PC-dados.
+
+REQUISITOS
+- Windows 10/11 64 bits.
+- Processador Intel Core de 4ª geração (Haswell, 2013) ou mais novo, ou AMD Ryzen. Se o jogo
+  fechar logo de cara com o ERRO 24, o seu processador não tem instruções que o jogo do PS4
+  usa (AVX, BMI, MOVBE...). Não é download com defeito; suporte a processadores mais antigos
+  (Intel de 2ª e 3ª geração) está nos planos.
+- Placa de vídeo fraca: use a resolução 1280x720 na aba GRÁFICOS.
+- Placa de vídeo com Vulkan 1.3 (NVIDIA GTX 900+, AMD RX 400+, Intel Arc), driver atualizado.
+  Vídeo integrado Intel UHD (notebooks) ainda não funciona.
+- 16 GB de RAM recomendados (com 8 GB, deixe a memória virtual do Windows em 16 GB).
+
+Licença: GPL v2 ou posterior (LICENSE.txt). FIFA e EA SPORTS são marcas da Electronic Arts; este
+projeto não tem relação com a EA nem com a Sony.

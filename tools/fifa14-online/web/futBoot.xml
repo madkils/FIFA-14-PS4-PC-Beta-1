@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- fifa14 private server: Ultimate Team boot config (FUTBOOTCFGFILE_URL). Says FUT is available
+     (futNotAvailable 0) and which DIME ids hold its content. Layout after Mk0M/Impulsum14 (Apache-2.0). -->
+<FutCfg>
+  <cfgVersion>2</cfgVersion>
+  <futDlc>
+    <fut11>
+      <minorVersion>2</minorVersion>
+      <revision>
+        <futSubVersion>1</futSubVersion>
+        <Language value="all"><dimeUniqueId>0B11D001</dimeUniqueId><size>1073741824</size></Language>
+      </revision>
+      <revision>
+        <futSubVersion>2</futSubVersion>
+        <Language value="all"><dimeUniqueId>0B11D002</dimeUniqueId><size>1073741824</size></Language>
+      </revision>
+      <key><futKeyType>0</futKeyType><dimeUniqueId>0B11D000</dimeUniqueId></key>
+      <bootString>host=fut.ea.com,port=12345</bootString>
+      <futNotAvailable>0</futNotAvailable>
+    </fut11>
+    <fut12>
+      <minorVersion>1</minorVersion>
+      <revision>
+        <futSubVersion>1</futSubVersion>
+        <Language value="all"><dimeUniqueId>0B11D001</dimeUniqueId><size>1073741824</size></Language>
+      </revision>
+      <key><futKeyType>0</futKeyType><dimeUniqueId>0B11D000</dimeUniqueId></key>
+      <bootString>host=fut.ea.com,port=12345</bootString>
+      <futNotAvailable>0</futNotAvailable>
+    </fut12>
+  </futDlc>
+</FutCfg>

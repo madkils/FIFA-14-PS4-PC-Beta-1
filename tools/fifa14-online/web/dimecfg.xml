@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- fifa14 private server: DIME (store/content) config, minimal: the PS4 game only, no paid items.
+     Shape after Mk0M/Impulsum14 (Apache-2.0). -->
+<dime>
+	<configFormatVersion>1</configFormatVersion>
+	<fileVersion>10</fileVersion>
+	<kettleRescanInterval>12000</kettleRescanInterval>
+	<games>
+		<game>
+			<index>0</index>
+			<name>FIFA 14</name>
+			<kettle>
+				<serviceLabels>
+					<store serviceLabel="0" />
+					<store name="CUSA00111_00" serviceLabel="1" />
+				</serviceLabels>
+			</kettle>
+		</game>
+		<primaryGameIndex>0</primaryGameIndex>
+	</games>
+	<content>
+		<pulcs>
+			<pulc>
+				<uniqueId>0f14aaab</uniqueId>
+				<name>Full Title</name>
+				<gameIndex>0</gameIndex>
+				<dimeVersion>0</dimeVersion>
+				<kettle>
+					<productId>SAMPLEFIFA14GAME</productId>
+					<entitlementId>SAMPLEFIFA14GAME</entitlementId>
+					<purchaseable>false</purchaseable>
+					<advertise>false</advertise>
+				</kettle>
+			</pulc>
+		</pulcs>
+		<consumables>
+		</consumables>
+	</content>
+</dime>

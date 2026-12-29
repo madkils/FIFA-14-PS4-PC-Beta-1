@@ -1,0 +1,62 @@
+FIFA 14 PC (PORT DO PS4) - COMO JOGAR ONLINE COM OS AMIGOS / NA LIVE
+===================================================================
+
+O online não usa a EA: um PC "hospeda" o servidor do port e todos entram nele. Para ninguém
+precisar abrir porta no roteador nem ver o IP de casa de ninguém, usamos uma rede virtual
+gratuita, o RADMIN VPN (radmin-vpn.com). Todos instalam o mesmo programa.
+
+----------------------------------------------------------------------------------------
+1) QUEM HOSPEDA (ex.: o dono da live) - uma vez
+----------------------------------------------------------------------------------------
+ a. Instale o Radmin VPN. Rede > Criar rede: dê um nome e uma senha.
+    O Radmin mostra o SEU IP da rede virtual (começa com 26., ex.: 26.12.34.56). Anote.
+ b. Launcher do FIFA 14 > aba ONLINE > "Hospedar servidor neste PC".
+    Abre a janela "Servidor online": deixe aberta enquanto o pessoal joga.
+    Se o Firewall do Windows perguntar, PERMITIR (marque redes privadas E públicas).
+ c. Na mesma aba ONLINE: "Jogar online" = Ligado, escolha seu nome, e em "Servidor"
+    coloque o SEU IP DO RADMIN (26.x.x.x) - NÃO use 127.0.0.1, senão os outros não
+    conseguem jogar contra você.
+ d. Passe para os inscritos (no privado / Discord, NUNCA na tela da live):
+    nome da rede do Radmin, senha da rede, e o seu IP do Radmin (26.x.x.x).
+
+----------------------------------------------------------------------------------------
+2) QUEM ENTRA (inscritos) - uma vez
+----------------------------------------------------------------------------------------
+ a. Instale o Radmin VPN. Rede > Entrar numa rede existente: nome e senha que recebeu.
+ b. Launcher > aba ONLINE: "Jogar online" = Ligado; escolha um NOME ÚNICO (3 a 16 letras,
+    números, _ ou -); em "Servidor" coloque o IP do Radmin de quem hospeda (26.x.x.x).
+    O seu clube do UT fica ligado a esse nome: use SEMPRE o mesmo (com outro nome o servidor
+    cria um clube novo e vazio). Quem hospeda: o servidor guarda os clubes na pasta "dados";
+    ao trocar de versão, leve a pasta "dados" junto, senão todo mundo começa do zero.
+ c. JOGAR. Se o Firewall do Windows perguntar quando o jogo abrir: PERMITIR.
+
+----------------------------------------------------------------------------------------
+3) DENTRO DO JOGO
+----------------------------------------------------------------------------------------
+ - Ao abrir, o jogo entra sozinho no servidor (o seu nome aparece no canto de cima).
+   Se aparecer "Entrar nos servidores da EA", aperte R3 (C no teclado).
+ - AMISTOSOS ONLINE (por convite): os dois entram em Amistosos Online; um escolhe o amigo
+   na lista e convida; o outro aceita. Lobby > escolham os times > Pronto > partida.
+ - ULTIMATE TEAM: cada jogador tem o SEU clube (começa com 10 milhões de moedas; estádios,
+   uniformes, bolas e escudos liberados em Meu Clube). Contra outra pessoa:
+   UT > JOGAR > "Jogo Individual Online": os dois escolhem essa opção ao mesmo tempo e o
+   servidor junta vocês (busca de adversário). Quem procurar sozinho espera ~30 s e tenta de novo.
+ - Ninguém vê a lista inteira de jogadores do servidor? Todos precisam estar ligados no mesmo
+   servidor (mesmo IP 26.x.x.x) e com nomes diferentes.
+
+----------------------------------------------------------------------------------------
+4) SE NÃO FUNCIONAR
+----------------------------------------------------------------------------------------
+ - "Não foi possível conectar"/carregando para sempre: o Radmin está ligado e na mesma rede?
+   O IP em "Servidor" é o 26.x de quem hospeda? A janela "Servidor online" está aberta?
+   O Firewall de quem hospeda tem as duas permissões?
+ - O convite/busca junta, mas a partida não começa ("Esperando adversário"): Firewall
+   bloqueando o jogo (porta UDP 3659) em um dos dois PCs, ou quem hospeda pôs 127.0.0.1.
+ - Mande o arquivo de dados\logs (os dois lados) e o texto da janela do servidor.
+
+LIMITES DESTA BETA
+ - Partidas 1 contra 1. O PC de quem hospeda precisa ficar ligado com o servidor aberto.
+ - UT ainda sem Temporada Online/Torneios completos, sem jogadores lendários (clássicos).
+ - ESTOU TRABALHANDO NUM SERVIDOR OFICIAL, ligado 24 horas: com ele ninguém vai precisar de
+   Radmin nem de um PC hospedando, é só abrir o jogo e jogar. Ele vem numa próxima beta;
+   até lá, use o jeito acima.

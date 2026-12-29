@@ -1,0 +1,201 @@
+# fifa14 launcher: stadiums with a 3D model and balls (ids of the game; names from its pt-BR texts)
+# kind<TAB>id<TAB>name
+stadium	1	Old Trafford
+stadium	2	Santiago Bernabéu
+stadium	4	Stade Gerland
+stadium	5	San Siro
+stadium	6	Camp Nou
+stadium	9	Signal Iduna Park
+stadium	10	Estádio Mestalla
+stadium	13	Anfield
+stadium	14	Parc des Princes
+stadium	15	Amsterdam ArenA
+stadium	26	Forest Park Stadium
+stadium	28	Stamford Bridge
+stadium	29	Stade Vélodrome
+stadium	30	Veltins Arena
+stadium	32	Crown Lane
+stadium	33	Union Park Stadium
+stadium	34	Town Park
+stadium	35	Euro Park
+stadium	41	Imtech Arena
+stadium	42	Estádio Vicente Calderón
+stadium	100	St. James' Park
+stadium	104	Estádio Azteca
+stadium	116	White Hart Lane
+stadium	135	Olympiastadion
+stadium	137	Allianz Arena
+stadium	147	Stadion Europa
+stadium	149	Stade Kokoto
+stadium	153	Aloha Park
+stadium	155	Wembley Stadium
+stadium	156	Emirates Stadium
+stadium	157	Estádio Olímpico
+stadium	158	Estadio de las Artes
+stadium	172	Estádio FIWC
+stadium	174	Stadio Comunale
+stadium	175	Arena del Centenario
+stadium	176	Waldstadion
+stadium	177	La Canchita
+stadium	178	Stadion Neder
+stadium	179	Stade Municipal
+stadium	180	Ivy Lane
+stadium	181	El Monumento
+stadium	182	Stadion 23. Maj
+stadium	183	Estadio El Medio
+stadium	184	América do Norte
+stadium	185	América do Sul
+stadium	186	Sul da Europa
+stadium	187	Europa Oriental
+stadium	188	Europa Central
+stadium	189	Reino Unido
+stadium	190	Ásia
+stadium	192	El Libertador
+stadium	193	Stadio Classico
+stadium	194	Eastpoint Arena
+stadium	195	Stadion Olympik
+stadium	196	Stadion Hanguk
+stadium	197	O Dromo
+stadium	212	Estádio Presidente G.Lopes
+stadium	225	Akaaroa Stadium
+stadium	228	Court Lane
+stadium	229	Arena D'Oro
+stadium	238	África
+stadium	246	Etihad Stadium
+stadium	247	Juventus Stadium
+stadium	248	BC Place Stadium
+stadium	249	Molton Road
+stadium	250	Oceanic Arena
+stadium	260	Donbass Arena
+stadium	261	Sanderson Park
+stadium	262	Estádio Rei Fahd
+stadium	264	La Bombonera
+stadium	265	Goodison Park
+stadium	276	Estádio do Maracanã
+ball	0	EA SPORTS™ Branca/Azul
+ball	1	EA SPORTS™ Branca/Preta
+ball	2	EA SPORTS™ Leather
+ball	3	EA SPORTS™ Classic Laranja
+ball	4	EA SPORTS™ Preta/Prateada
+ball	5	EA SPORTS™ Preta/Branca
+ball	6	EA SPORTS™ Branca/Preta #2
+ball	7	EA SPORTS™ Amarela/Preta
+ball	8	EA SPORTS™ Azul/Branca
+ball	9	EA SPORTS™ Laranja
+ball	10	EA SPORTS™ Vermelha
+ball	11	EA SPORTS™ Azul
+ball	12	EA SPORTS™ Amarela
+ball	13	EA SPORTS™ Preta/Branca #2
+ball	14	EA SPORTS™ Azul/Branca #2
+ball	15	EA SPORTS™ Vermelha/Branca
+ball	16	EA SPORTS™ Prateada/Preta
+ball	17	EA SPORTS™ Vermelha/Branca #2
+ball	18	EA SPORTS™ Preta/Azul
+ball	19	EA SPORTS™ Azul/Branca #3
+ball	20	EA SPORTS™ Vermelha/Branca #3
+ball	21	EA SPORTS™ Branca/Azul #2
+ball	22	EA SPORTS™ Prateada/Azul
+ball	23	EA SPORTS™ FC OMB
+ball	31	adidas AFA OMB
+ball	32	adidas Cafusa OMB
+ball	33	adidas DFL OMB
+ball	34	adidas Glider - Edição Especial do EA SPORTS
+ball	35	adidas f50 X-ite Amarelo Vívido/Preta/Verde Zest
+ball	36	adidas Fevernova
+ball	37	adidas 11pro Glider - Preta/Verde
+ball	38	adidas 11pro Glider - Preta/Verde-limão
+ball	39	adidas 11pro Glider - Preta/Vermelha
+ball	40	adidas 11pro Glider - Rosa/Preta
+ball	41	adidas 11pro Glider - Preta/Branca
+ball	42	adidas 11pro Glider - Branca/Azul
+ball	43	adidas 11pro Glider - Branca/Amarela
+ball	44	adidas Jabulani
+ball	45	adidas LFP OMB
+ball	46	adidas MLS OMB
+ball	47	adidas Predator Glider - Azul/Branca/Laranja
+ball	48	adidas Predator Glider - Verde/Preta/Eletricidade
+ball	49	adidas Predator Glider - Branca/Preta/Vermelha
+ball	50	adidas Telstar Duralast
+ball	51	adidas Tricolore
+ball	52	Derbystar Brillant Design Eredivisie
+ball	53	Lotto Twister - Branca/Preta/Vermelha
+ball	54	Nike Incyte PL
+ball	55	Nike Incyte LFP
+ball	56	Nike Incyte
+ball	57	Nike Incyte KSA
+ball	58	Puma King OMB
+ball	59	Puma PowerCat 1.12 Italia OMB
+ball	60	Puma PowerCat 1.12 OMB
+ball	61	Uhlsport LFP Ligue 2
+ball	62	Umbro Ceramica - Laranja/Preta
+ball	63	Umbro Ceramica - Branca/Preta/Escarlate
+ball	64	Umbro Ceramica - Amarela/Preta/Escarlate
+ball	65	Umbro Neo 150 Elite - Branca/Preta
+ball	66	Umbro Neo 150 Elite - Amarela/Preta
+ball	67	Hummel Concept 1.0
+ball	68	Kappa Locusta
+ball	69	Mitre Delta V12
+ball	72	Penalty Campo Pro S11
+ball	73	Penalty Brasil 70
+ball	74	Warrior Skreamer Pro
+ball	80	adidas f50 X-ite - Brilhante/Verde Terra/Zest Solar
+ball	81	adidas f50 X-ite - Zest Solar/Preta/Amora-claro
+ball	82	adidas f50 X-ite - Azul Solar/Branca/Zest Solar
+ball	83	adidas 11pro Glider - Branca/Preta/Prata Metálico
+ball	84	adidas 11pro Glider - Branca/Preta/Verde-claro
+ball	85	adidas 11pro Glider - Branca/Roxo-claro/Amora-claro
+ball	86	adidas Predator Glider - Preta/Branca/Amora
+ball	87	adidas Predator Glider - Branca/Solar/Verde Terra
+ball	88	Nike Incyte PL - Hi-Vis
+ball	89	Nike Incyte LFP - Hi-Vis
+ball	90	Puma evoPOWER OMB
+ball	91	adidas Brazuca
+ball	121	adidas Tango 12
+ball	122	adidas Glider - Branca/Preta
+ball	123	adidas Glider - Preta/Verde
+ball	124	adidas Glider - Rosa/Preta
+ball	125	adidas Glider - Branca/Azul
+ball	126	adidas Glider - Preta/Vermelha
+ball	127	adidas F50 X-ite - Vermelha/Azul
+ball	128	adidas F50 X-ite - Laranja/Amarela
+ball	129	adidas F50 X-ite - Preta/Laranja
+ball	130	adidas F50 X-ite - Branca/Preta
+ball	131	adidas F50 X-ite - Azul/Vermelha
+ball	132	adidas F50 X-ite - Rosa/Preta
+ball	133	adidas F50 X-ite - Rosa escuro/Preta
+ball	134	adidas F50 X-ite - Prata/Amarela
+ball	135	adidas F50 X-ite - Verde/Preta
+ball	136	adidas AFA OMB
+ball	137	adidas MLS Prime OMB
+ball	138	adidas MLS Finals OMB
+ball	139	adidas DFL OMB
+ball	140	adidas DFL Winter OMB
+ball	141	adidas Predator - Azul/Vermelha/Branca
+ball	142	adidas Predator - Preta/Laranja/Branca
+ball	143	adidas Predator - Rosa/Branca/Preta
+ball	144	adidas Predator - Preta/Vermelha/Branca
+ball	145	adidas Predator - Branca/Azul/Vermelha
+ball	146	adidas LFP OMB
+ball	147	adidas LFP Winter OMB
+ball	148	Derbystar Brillant APS Eredivisie
+ball	149	Hummel 0.2 Concept
+ball	150	Hummel 0.8 Concept
+ball	151	Mitre Tensile - SPL
+ball	152	Mitre Delta V12 FL
+ball	153	Mitre Delta V12
+ball	154	Nike Maxim
+ball	155	Nike Maxim - EPL
+ball	156	Nike Maxim - LFP
+ball	157	Nike Maxim - Hi-Vis
+ball	160	adidas Tango 12 - K-League
+ball	161	Nike Maxim - A-League
+ball	162	Puma PowerCat 1.12 Statement Ball
+ball	163	Puma PowerCat 1.12 Italia Ball
+ball	164	Umbro Neo 2 Pro - Branca/Azul-crepúsculo
+ball	165	Umbro Neo 2 Pro Hi Vis – Amarela/Azul-crepúsculo
+ball	166	Umbro Neo 2 Pro England - Branca/Vermelha
+ball	167	Umbro Neo 2 Pro - Branca/Preta
+ball	168	Umbro Neo 2 Pro Hi Vis - Amarela/Azul
+ball	169	Kappa Locusta
+ball	172	Nike Maxim - Saudi
+ball	173	Uhlsport LFP Ligue 2
